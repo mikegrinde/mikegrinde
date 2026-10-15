@@ -1,47 +1,40 @@
-# Mike Grinde — Revenue & GTM Architect
+# Mike Grinde — Customer & Client Leader | Executive Operator
 
-20 years building revenue engines at the intersection of GTM strategy, post-sales, and AI-powered operations.
+I work at the intersection of customer, strategy, operations, and technology — turning complex business problems into operating action.
 
-Currently focused on architecting GTM systems that actually work — not just reporting on them.
+20 years leading enterprise customers, cross-functional teams, and business transformation, with hands-on work exploring how AI, data, and systems can create operating leverage.
 
----
+## What I Build & Explore
 
-## What I Build
-
-- **AI-powered GTM agents** — tools that automate the manual ops work slowing revenue teams down
-- **Revenue & post-sales systems** — onboarding, expansion, and retention infrastructure
-- **GTM diagnostic frameworks** — identifying where pipeline, process, and data break down
-
----
+- **AI-enabled workflows & agents** — practical applications of AI to reduce repetitive work, connect information, and improve decisions
+- **Operating systems & tools** — turning messy business processes into structured, scalable workflows
+- **Product experiments** — using AI-assisted development to rapidly test ideas, workflows, and customer experiences
 
 ## Live Projects
 
 | Project | What it does |
 |---|---|
-| [mikegrinde.com](https://mikegrinde.com) | Personal site + Agent Lab — live GTM tools built with AI |
-| Operational Debt Auditor | Diagnoses hidden revenue friction in GTM systems |
-| Application Architect | AI-powered job fit scoring and narrative generator |
-| Resume Architect | Tailored resume + cover letter generator |
-
----
+| [mikegrinde.com](https://mikegrinde.com) | Personal site + Agent Lab — experiments in applied AI and automation |
+| G6 Golf | Mobile-first golf game and product experiment |
+| Career OS / Atlas | AI-enabled career operating system for evidence, opportunity evaluation, and application workflows |
+| G6 Advisory | Advisory platform and operating infrastructure |
 
 ## Background
 
-- **GrowthLoop** — Director of Customer Experience (Google Cloud CDP partner)
-- **MediaMonks/Monks** — Forward-deployed operator embedded at Google (150% YoY account revenue growth)
-- **Adara** (acquired by RateGain) — Revenue & partnerships
-- GTM roles spanning MarTech, CDP, AdTech, and AI/SaaS
+- **GrowthLoop** — Director of Customer Experience; strategic business lead for ~$5.2M Google portfolio
+- **MediaMonks / Firewood** — Senior Account Director and embedded Strategy & Operations leader supporting Google
+- **ADARA** — Customer Success, Account Management, and Business Operations leadership
+- **G6 Advisory** — Principal Advisor working across customer, strategy, operations, and AI
 
----
+My career has consistently involved working across functional boundaries — connecting customers, teams, data, systems, and strategy to improve how businesses operate.
 
 ## Currently Exploring
 
-- GTM co-founder opportunity at a credential monitoring startup
-- AI consulting — building agent infrastructure for small business operators
-- Claude Code + GitHub as primary build environment (replacing Replit)
-
----
+- Applied AI and agentic workflows
+- AI-assisted product development
+- Customer and post-sales operating systems
+- Human-in-the-loop automation and decision support
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/michaelgrinde/) • [mikegrinde.com](https://mikegrinde.com)
+[LinkedIn] · [mikegrinde.com]
