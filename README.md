@@ -1,40 +1,44 @@
-# Mike Grinde — Customer & Client Leader | Executive Operator
 
-I work at the intersection of customer, strategy, operations, and technology — turning complex business problems into operating action.
+# Mike Grinde
+**Customer & Client Leader | Executive Operator**
 
-20 years leading enterprise customers, cross-functional teams, and business transformation, with hands-on work exploring how AI, data, and systems can create operating leverage.
+I turn complex business problems into better decisions, operating systems, and execution.
+
+For 20 years, I've led enterprise customer relationships, client portfolios, teams, and business operations across strategy, technology, and delivery. My work connects customer priorities with the people, information, and operating models needed to deliver results.
 
 ## What I Build & Explore
 
-- **AI-enabled workflows & agents** — practical applications of AI to reduce repetitive work, connect information, and improve decisions
-- **Operating systems & tools** — turning messy business processes into structured, scalable workflows
-- **Product experiments** — using AI-assisted development to rapidly test ideas, workflows, and customer experiences
+- **AI-enabled workflows and agents** — Practical tools that connect fragmented information, reduce repetitive work, and improve decisions.
+- **Operating systems and decision support** — Structured workflows, governance, and visibility that help teams execute consistently.
+- **Product experiments** — AI-assisted development to test products, workflows, and customer experiences.
 
-## Live Projects
+## Selected Projects
 
-| Project | What it does |
+| Project | Focus |
 |---|---|
-| [mikegrinde.com](https://mikegrinde.com) | Personal site + Agent Lab — experiments in applied AI and automation |
-| G6 Golf | Mobile-first golf game and product experiment |
-| Career OS / Atlas | AI-enabled career operating system for evidence, opportunity evaluation, and application workflows |
-| G6 Advisory | Advisory platform and operating infrastructure |
+| [MikeGrinde.com](https://mikegrinde.com/) | Executive background and Agent Lab experiments in applied AI and automation |
+| [Friday OS](https://github.com/mikegrinde/friday-os) | Personal AI operating system connecting work context, operational state, priorities, and a management dashboard |
+| Career OS / Atlas | Evidence-driven career operating system for opportunity evaluation, positioning, and application workflows |
+| [G6 Golf](https://playg6golf.com/) | Mobile-first golf game and zero-to-one product experiment |
+| G6 Advisory | Independent advisory practice focused on customer leadership, business operations, transformation, and practical AI adoption |
 
-## Background
+## Executive Background
 
-- **GrowthLoop** — Director of Customer Experience; strategic business lead for ~$5.2M Google portfolio
-- **MediaMonks / Firewood** — Senior Account Director and embedded Strategy & Operations leader supporting Google
-- **ADARA** — Customer Success, Account Management, and Business Operations leadership
-- **G6 Advisory** — Principal Advisor working across customer, strategy, operations, and AI
+- **GrowthLoop** — Director of Customer Experience. Led the Professional Services division serving Google across four business units, representing approximately 30% of company ARR. Directed strategic customer leadership, commercial planning, and cross-functional technical delivery.
 
-My career has consistently involved working across functional boundaries — connecting customers, teams, data, systems, and strategy to improve how businesses operate.
+- **MediaMonks / Firewood** — Senior Account Director and embedded Strategy & Operations leader supporting Google's global Product Marketing organization. Scaled teams and enterprise marketing operating programs across regions.
 
-## Currently Exploring
+- **ADARA** — Progressed from enterprise account and Customer Success leadership into Global Business Operations, connecting commercial, delivery, and technical workflows across North America, EMEA, and APAC.
 
-- Applied AI and agentic workflows
-- AI-assisted product development
-- Customer and post-sales operating systems
-- Human-in-the-loop automation and decision support
+- **G6 Advisory** — Building an independent advisory practice and practical AI-enabled operating tools.
+
+The through-line is turning complex customer and business information into decisions, then translating those decisions into operating action.
+
+## Current Focus
+
+Customer & Client Leadership · Strategy & Operations · Enterprise Transformation · AI-Enabled Operating Systems · Complex Program Execution
 
 ## Connect
 
-[LinkedIn] · [mikegrinde.com]
+- [LinkedIn](https://www.linkedin.com/in/mikegrinde/)
+- [Personal Website](https://mikegrinde.com/)
