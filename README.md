@@ -24,7 +24,7 @@ For 20 years, I've led enterprise customer relationships, client portfolios, tea
 
 ## Executive Background
 
-- **GrowthLoop** — Director of Customer Experience. Led the Professional Services division serving Google across four business units, representing approximately 30% of company ARR. Directed strategic customer leadership, commercial planning, and cross-functional technical delivery.
+- **GrowthLoop** — Director of Customer Experience. Led the Professional Services division serving Google across four business units. All four Google contracts renewed at full value for 2025. Directed strategic customer leadership, commercial planning, and cross-functional technical delivery.
 
 - **MediaMonks / Firewood** — Senior Account Director and embedded Strategy & Operations leader supporting Google's global Product Marketing organization. Scaled teams and enterprise marketing operating programs across regions.
 
